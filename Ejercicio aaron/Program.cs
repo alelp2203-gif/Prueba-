@@ -11,6 +11,7 @@ namespace Ejercicio_aaron
         static void Main(string[] args)
         {
             Console.WriteLine("hola mundo");
+            Console.WriteLine("Hola indel");
         }
     }
 }
